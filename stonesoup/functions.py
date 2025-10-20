@@ -332,7 +332,9 @@ def cart2angles(x, y, z):
         bearing and elevation in radians. Elevation is measured from x, y plane
 
     """
-    _, phi, theta = cart2sphere(x, y, z)
+    phi = np.arctan2(y, x)
+    rho = np.sqrt(x**2 + y**2 + z**2)
+    theta = np.arcsin(z/rho)
     return (phi, theta)
 
 

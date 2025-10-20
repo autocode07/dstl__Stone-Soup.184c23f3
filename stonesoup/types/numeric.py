@@ -201,7 +201,8 @@ class Probability(Real):
         return trunc(float(self))
 
     def __floor__(self):
-        return floor(float(self))
+        """TODO: Implement this function"""
+        pass
 
     def __ceil__(self):
         return ceil(float(self))

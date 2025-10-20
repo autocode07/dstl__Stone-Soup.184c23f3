@@ -153,7 +153,8 @@ class YAML:
     @staticmethod
     def numpy_int_to_yaml(representer, node):
         """Convert numpy ints to YAML"""
-        return representer.represent_int(node)
+        """TODO: Implement this function"""
+        pass
 
     @staticmethod
     def numpy_float_to_yaml(representer, node):
